@@ -28,7 +28,7 @@ this directory.
 
 ## Acknowledgements
 
-Carotid artery segmentation uses [SAM-Med2D](https://github.com/OpenGVLab/SAM-Med2D) weights (sam-med2d_b.pth, released by the SAM-Med2D authors), which adapt Meta's Segment Anything Model to medical images. We do not train the segmentation model from scratch for carotid artery segmentation.
+Carotid artery segmentation was performed using the publicly released [SAM-Med2D](https://github.com/OpenGVLab/SAM-Med2D) checkpoint (sam-med2d_b.pth) with expert-defined bounding-box prompts. The pretrained checkpoint was used without carotid-specific training or fine-tuning.
 
 ```bibtex
 @misc{cheng2023sammed2d,
