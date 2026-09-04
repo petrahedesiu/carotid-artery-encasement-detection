@@ -28,8 +28,7 @@ this directory.
 
 ## Acknowledgements
 
-Carotid artery segmentation uses [SAM-Med2D](https://github.com/OpenGVLab/SAM-Med2D),
-which adapts the Segment Anything Model to medical images.
+Carotid artery segmentation uses [SAM-Med2D](https://github.com/OpenGVLab/SAM-Med2D) weights (sam-med2d_b.pth, released by the SAM-Med2D authors), which adapt Meta's Segment Anything Model to medical images. We do not train the segmentation model from scratch for carotid artery segmentation.
 
 ```bibtex
 @misc{cheng2023sammed2d,
